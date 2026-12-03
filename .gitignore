@@ -3,3 +3,5 @@ __pycache__/
 .env/
 venv/
 .vscode/
+# Output of create_sample_dataset.py
+sample_dataset/
