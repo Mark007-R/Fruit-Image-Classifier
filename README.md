@@ -82,7 +82,6 @@ Saved model files (.pkl) contain:
 - **OpenCV**: Image processing
 - **scikit-learn**: Machine learning algorithms
 - **Pillow**: Image handling in GUI
-- **Matplotlib**: Plotting (if needed)
 - **Tkinter**: GUI framework (included with Python)
 
 

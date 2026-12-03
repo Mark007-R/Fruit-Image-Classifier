@@ -2,4 +2,3 @@ numpy
 opencv-python
 scikit-learn==1.7.2   # Models/Model.pkl was saved with 1.7.2; other versions warn on load
 Pillow
-matplotlib
